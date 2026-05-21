@@ -1,0 +1,63 @@
+2026-05-21 20:19:32,334 - INFO - Fetching stock data for: AAPL
+2026-05-21 20:19:33,465 - INFO - Rows fetched: 124
+2026-05-21 20:19:33,802 - INFO - Generating AI analysis
+2026-05-21 20:19:42,458 - INFO - Fetching stock data for: tcs
+2026-05-21 20:19:43,435 - ERROR - $TCS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+2026-05-21 20:19:43,436 - INFO - Rows fetched: 0
+2026-05-21 20:19:49,000 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-21 20:20:00,424 - INFO - Fetching stock data for: infosys
+2026-05-21 20:20:01,863 - ERROR - HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: INFOSYS"}}}
+2026-05-21 20:20:02,474 - ERROR - $INFOSYS: possibly delisted; no price data found  (period=6mo) (Yahoo error = "No data found, symbol may be delisted")
+2026-05-21 20:20:02,476 - INFO - Rows fetched: 0
+2026-05-21 20:20:49,513 - INFO - Fetching stock data for: TCS.NS
+2026-05-21 20:20:49,819 - INFO - Rows fetched: 123
+2026-05-21 20:20:50,185 - INFO - Generating AI analysis
+2026-05-21 20:21:00,206 - INFO - Fetching stock data for: TCS.NS
+2026-05-21 20:21:00,402 - INFO - Rows fetched: 23
+2026-05-21 20:21:00,772 - INFO - Generating AI analysis
+2026-05-21 20:21:01,308 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-21 20:21:14,865 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-05-21 20:21:14,867 - INFO - AI analysis completed
+2026-05-21 20:23:57,892 - INFO - Fetching stock data for: TCS.NS
+2026-05-21 20:23:58,474 - INFO - Rows fetched: 123
+2026-05-21 20:23:58,474 - INFO - Price             Close         High          Low         Open   Volume
+Ticker           TCS.NS       TCS.NS       TCS.NS       TCS.NS   TCS.NS
+Date                                                                   
+2025-11-21  3094.348145  3113.401674  3079.222958  3088.651652  4177037
+2025-11-24  3085.115967  3122.142811  3075.098129  3101.616062  6703764
+2025-11-25  3063.508789  3093.562543  3059.383825  3089.142887  2737920
+2025-11-26  3106.428467  3121.258962  3061.348076  3063.115986  2508527
+2025-11-27  3080.598145  3123.223170  3069.205159  3123.223170  2836233
+2026-05-21 20:23:58,892 - ERROR - unsupported format string passed to Series.__format__
+Traceback (most recent call last):
+  File "/Users/satishadapa/Documents/satish/Career/AI/genai-price-comparison/app.py", line 237, in <module>
+    <h2>₹{latest_close:.2f}</h2>
+         ^^^^^^^^^^^^^^^^^^
+TypeError: unsupported format string passed to Series.__format__
+2026-05-21 20:24:59,884 - INFO - Fetching stock data for: TCS.NS
+2026-05-21 20:25:00,456 - INFO - Rows fetched: 123
+2026-05-21 20:25:00,952 - ERROR - float() argument must be a string or a real number, not 'Series'
+Traceback (most recent call last):
+  File "/Users/satishadapa/Documents/satish/Career/AI/genai-price-comparison/app.py", line 218, in <module>
+    latest_close = float(
+        df['Close'].iloc[-1]
+    )
+TypeError: float() argument must be a string or a real number, not 'Series'
+2026-05-21 20:26:16,742 - INFO - Fetching stock data for: TCS.NS
+2026-05-21 20:26:17,441 - INFO - Rows fetched: 123
+2026-05-21 20:26:17,441 - INFO - Price             Close         High          Low         Open   Volume
+Ticker           TCS.NS       TCS.NS       TCS.NS       TCS.NS   TCS.NS
+Date                                                                   
+2025-11-21  3094.348145  3113.401674  3079.222958  3088.651652  4177037
+2025-11-24  3085.115967  3122.142811  3075.098129  3101.616062  6703764
+2025-11-25  3063.508789  3093.562543  3059.383825  3089.142887  2737920
+2025-11-26  3106.428467  3121.258962  3061.348076  3063.115986  2508527
+2025-11-27  3080.598145  3123.223170  3069.205159  3123.223170  2836233
+2026-05-21 20:26:17,451 - ERROR - arg must be a list, tuple, 1-d array, or Series
+Traceback (most recent call last):
+  File "/Users/satishadapa/Documents/satish/Career/AI/genai-price-comparison/app.py", line 196, in <module>
+    df["Open"] = pd.to_numeric(df["Open"])
+                 ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/Users/satishadapa/Documents/satish/Career/AI/genai-price-comparison/venv/lib/python3.14/site-packages/pandas/core/tools/numeric.py", line 212, in to_numeric
+    raise TypeError("arg must be a list, tuple, 1-d array, or Series")
+TypeError: arg must be a list, tuple, 1-d array, or Series
